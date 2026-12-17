@@ -1,7 +1,7 @@
 {
   "name": "Color Mix — 油畫厚塗物理調色",
   "short_name": "Color Mix",
-  "description": "純前端油畫厚塗物理調色遊戲：Kubelka-Munk 光譜混色、WebGL2 畫布、CIEDE2000 評分與色卡本收集。",
+  "description": "純前端油畫厚塗物理調色遊戲：真實油畫互動畫布、感知色差評分、千色色卡本收集與每日一色挑戰。",
   "lang": "zh-Hant",
   "start_url": "./",
   "scope": "./",
